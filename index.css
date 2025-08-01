@@ -1,0 +1,71 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.d1{
+    width: 100%;
+    height: 100vh;
+}
+.box1{
+    text-align: center;
+    margin: 10px;
+    padding: 50px;
+    height: 10vh;
+    width: 60%;
+    background-color: rgb(200, 138, 56);
+}
+.class1{
+    width: 100%;
+    height: 25%;
+    background-color: rgb(255, 255, 255);
+    display: flex;
+    gap: 10px;
+}
+.class1-child{
+    width: 100%;
+    height: 50%;
+}
+.class-left{
+    width: 90px;
+    height: 20vh;
+    padding: 10px;
+    background-color: rgb(189, 67, 191);
+    margin: 5px;
+}
+.class-right{
+    text-align: center;
+    width: 54%;
+    background-color: rgb(183, 77, 93);
+}
+
+.class2{
+        width: 100%;
+    height: 25%;
+    background-color: rgb(255, 255, 255);
+    display:flex;
+    gap: 10px;
+}
+.class2-child{
+    width: 100%;
+    height: 50%;
+}
+.class2-left{
+    width: 50vh;
+    height: 20vh;
+    padding: 10px;
+    background-color: rgb(17, 104, 17);
+    margin: 5px;
+}
+.class2-right{
+    height: 30vh;
+    text-align: center;
+    width: 20%;
+    background-color: rgb(80, 159, 205);
+}
+.class2-right1{
+    height: 30vh;
+    text-align: center;
+    width: 20%;
+    background-color: rgb(179, 50, 188);
+}
